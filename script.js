@@ -18,6 +18,14 @@ const initialMenu = [
     },
     {
         id: 3,
+        title: "X-Salada Artesanal",
+        desc: "Hambúrguer 180g, queijo cheddar, Alface, Tomate, Cebola.",
+        price: 22.50,
+        img: "https://t3.ftcdn.net/jpg/12/98/93/56/360_F_1298935654_5jgCT0UpdsWo2VV6f9aBXGKsFftGBDch.jpg",
+        category: "burgers"
+    },
+    {
+        id: 4,
         title: "Coca-Cola Lata",
         desc: "350ml bem gelada.",
         price: 5.00,
@@ -201,7 +209,7 @@ function checkoutWhatsApp() {
     message += `\n\nAguardo confirmação!`;
 
     // COLOCAR SEU NÚMERO AQUI (DDD + NÚMERO, APENAS DÍGITOS)
-    const phoneNumber = "5511999999999"; 
+    const phoneNumber = "5599984323844"; 
     
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     
